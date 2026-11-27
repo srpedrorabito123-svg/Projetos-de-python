@@ -1,0 +1,164 @@
+print("========SISTEMA FOCADO NO GEMINI E O SEU USO DO GEMINI E A IA NO GERAL NA PROGRAMAÇÃO======= \n")
+print("Esse texto/descrição é sobre o GEMINI e DEEP LEARNING: \n"
+"O Gemini é uma IA Generativa e Multimodal desenvolvida pelo Google que processa simultaneamente texto, imagens, áudios e vídeos. "
+"Seu funcionamento baseia-se na arquitetura Transformers e no aprendizado profundo (deep learning). \n" 
+"O Deep Learning é uma estrutura própria da IA que imita a rede neurocerebral do ser humano. "
+"Inicialmente alimentada por dados, ela permite à IA conectar novas ideias e construir mais ideias com as informações fornecidas, "
+"contando com a supervisão de um ser humano sempre que a IA precisa ser ajustada. \n")
+     
+opcoes = ["Mais informação sobre a IA", "Quiz de 10 perguntas sobre o Gemini e Deep leraning", "Repetir a explicação mais aprofundada", "Mais opções" ,"Sair"]
+bit = 0
+while True:
+    for i in range(len(opcoes)):
+        print(f"{i} - {opcoes[i]}")
+    escolha = int(input("Qual você escolhe?(somente o número correspondente da opção):"))
+    match escolha:
+            case 0:
+                print("Exie somente uma infromação complementar, sendo o sufiente para responder o quiz se quiser")
+                print("informação")
+            case 1:
+                print("Pergunta 01) O Gemini é uma IA do tipo: \n"
+                    "A) Generativa / Multimodal \n"
+                    "B) Analítica / Preditiva \n"
+                    "C) Visão Computacional \n"
+                    "D) ASI (Superinteligência Artificial) \n")
+                p1 = input("De sua resposta: ").strip().upper()
+                if p1 == "A":
+                     bit += 10
+                     print("você acertou, parabens.")
+                     print(f"Essa é sua pontuação por acertar: {bit}")
+                else:
+                     print("Você errou, a resposta correta é A")     
+                print("Pergunta 02) Quem desenvolveu a IA multimodal conhecida como Gemini? ")
+                print(
+                    "A) Microsoft \n" 
+                    "B) OpenAI \n"
+                    "C)  Google \n"
+                    "D)  Meta \n")
+                p2 = input("De sua resposta: ").strip().upper
+                if p2 == "C":
+                     bit += 10
+                     print("Você acertou, parabens.")
+                     print(f"Essa é sua pntuação por acertar: {bit}")
+                else:
+                     print("Você errou, a resposta certa é C")
+                print("Pergunta 03) o que o Gemini consegue processar simultaneamente por ser Multimodal?")
+                print(
+                    "A) Apenas códigos de programação estruturados \n"
+                    "B) Texto, imagens, áudios e vídeos \n"
+                    "C) Somente textos longos em PDF \n"    
+                    "D) Apenas comandos de voz e áudios \n")
+                p3 = input("De sua resposta: ").strip().upper()
+                if p3 == "B":
+                     bit += 10
+                     print("Parabens, você acertou")
+                     print(f"Essa é sua pntuação por acertar: {bit}")
+                else:
+                     print("Você errou, a resposta certa é B")
+                print("Pergunta 04) Em qual arquitetura se baseia o funcionamento do Gemini? \n"
+                    "A) Transformers \n"
+                    "B) Deep Web \n"
+                    "C) Binary Decision Diagrams \n"
+                    "D) Neural Link \n")
+
+                p4 = input("De sua resposta: ").strip().upper()
+                if p4 == "A":
+                    bit += 10
+                    print("você acertou, parabens.")
+                    print(f"Essa é sua pontuação por acertar: {bit}")
+                else:
+                    print("Você errou! A resposta correta era A.")
+
+                
+                print("Pergunta 05) O funcionamento do Gemini baseia-se na arquitetura Transformers e em qual outro conceito? \n"
+                    "A) Machine Core \n"
+                    "B) Aprendizado profundo (deep learning) \n"
+                    "C) Lógica booleana pura \n"
+                    "D) Algoritmos de ordenação rápida \n")
+                p5 = input("De sua resposta: ").strip().upper()
+                if p5 == "B":
+                    bit += 10
+                    print("você acertou, parabens.")
+                    print(f"Essa é sua pontuação por acertar: {bit}")
+                else:
+                    print("Você errou! A resposta correta era B.")
+
+                
+                print("Pergunta 06) O Deep Learning é uma estrutura própria da IA que imita qual parte do ser humano? \n"
+                    "A) O sistema ocular \n"
+                    "B) O código genético (DNA) \n"
+                    "C) A rede neurocerebral \n"
+                    "D) O coração e o sistema circulatório \n")
+                p6 = input("De sua resposta: ").strip().upper()
+                if p6 == "C":
+                    bit += 10
+                    print("você acertou, parabens.")
+                    print(f"Essa é sua pontuação por acertar: {bit}")
+                else:
+                    print("Você errou! A resposta correta era C.")
+
+                
+                print("Pergunta 07) O que a estrutura de Deep Learning permite que a IA faça com os dados fornecidos? \n"
+                    "A) Apague-os permanentemente após a leitura \n"
+                    "B) Conecte novas ideias e construa mais ideias \n"
+                    "C) Bloqueie o acesso humano às informações \n"
+                    "D) Apenas faça cópias idênticas e repetitivas \n")
+                p7 = input("De sua resposta: ").strip().upper()
+                if p7 == "B":
+                    bit += 10
+                    print("você acertou, parabens.")
+                    print(f"Essa é sua pontuação por acertar: {bit}")
+                else:
+                    print("Você errou! A resposta correta era B.")
+
+                
+                print("Pergunta 08) Quando a inteligência artificial precisa ser ajustada, quem faz essa supervisão? \n"
+                    "A) Um ser humano \n"
+                    "B) O próprio algoritmo automaticamente \n"
+                    "C) Uma outra IA mais antiga \n"
+                    "D) O servidor de banco de dados \n")
+                p8 = input("De sua resposta: ").strip().upper()
+                if p8 == "A":
+                    bit += 10
+                    print("você acertou, parabens.")
+                    print(f"Essa é sua pontuação por acertar: {bit}")
+                else:
+                    print("Você errou! A resposta correta era A.")
+
+                
+                print("Pergunta 09) Inicialmente, como a Inteligência Artificial é alimentada? \n"
+                    "A) Por comandos de voz aleatórios \n"
+                    "B) Por dados \n"
+                    "C) Por atualizações de hardware \n"
+                    "D) Por sinais de satélite \n")
+                p9 = input("De sua resposta: ").strip().upper()
+                if p9 == "B":
+                    bit += 10
+                    print("você acertou, parabens.")
+                    print(f"Essa é sua pontuação por acertar: {bit}")
+                else:
+                    print("Você errou! A resposta correta era B.")
+
+                
+                print("Pergunta 10) Qual é o foco principal desse sistema de IA que você está acessando? \n"
+                    "A) Focado no Gemini, no seu uso e na IA no geral na programação \n"
+                    "B) Desenvolvimento de jogos mobile offline \n"
+                    "C) Criação de planilhas financeiras automatizadas \n"
+                    "D) Gerenciamento de redes sociais e marketing \n")
+                p10 = input("De sua resposta: ").strip().upper()
+                if p10 == "A":
+                    bit += 10
+                    print("você acertou, parabens.")
+                    print(f"Essa é sua pontuação por acertar: {bit}")
+                else:
+                    print("Você errou! A resposta correta era A.")
+                              
+            case 2:
+                print("Texto auxiliar - Resumo rapido")
+                print("- Gemini : IA Generativa e Multimodal (texto, imagem, áudio, vídeo) baseada em Transformers e Deep Learning.")
+                print("- Deep Learnig : Estrutura que imita neurônios humanos, alimentada por dados para conectar/construer novas ideias.")
+                print("- observação : Supervisionada por humanos quando necessário, com foco na IA aplicada à programação.")
+            case 3:
+                print("")
+            case 4:
+                break
